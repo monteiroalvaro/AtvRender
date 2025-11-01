@@ -1,0 +1,32 @@
+{
+  "pessoas": [
+    {
+      "id": 1,
+      "nome": "Maria",
+      "sobrenome": "Silva",
+      "email": "maria.silva@example.com",
+      "idade": 28,
+      "telefone": "(11) 99999-0001",
+      "rua": "Rua das Flores, 100",
+      "bairro": "Centro",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "rg": "12.345.678-9",
+      "cpf": "123.456.789-00"
+    },
+    {
+      "id": 2,
+      "nome": "João",
+      "sobrenome": "Souza",
+      "email": "joao.souza@example.com",
+      "idade": 35,
+      "telefone": "(11) 98888-0002",
+      "rua": "Av. Brasil, 200",
+      "bairro": "Jardim",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "rg": "98.765.432-1",
+      "cpf": "111.222.333-44"
+    }
+  ]
+}
